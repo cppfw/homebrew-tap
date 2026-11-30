@@ -1,8 +1,8 @@
 class Libr4 < Formula
   desc "C++ 3d math library."
   homepage "https://github.com/cppfw/r4"
-  url "https://github.com/cppfw/r4/archive/1.0.113.tar.gz"
-  sha256 "a2c0db0d3413a669258b77385ec785fb9e52acfa6777fcda37773366dc804001"
+  url "https://github.com/cppfw/r4/archive/1.0.114.tar.gz"
+  sha256 "f2762f8791ad389cd2990336220ac97086ae0a3d6bb7b2e8f5dc82b05d5651c2"
 
   depends_on "prorab" => :build
   depends_on "prorab-extra" => :build
