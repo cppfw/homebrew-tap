@@ -1,8 +1,8 @@
 class LibruisRenderVulkan < Formula
   desc "Vulkan renderer for ruis GUI library."
   homepage "https://github.com/cppfw/ruis-render-vulkan"
-  url "https://github.com/cppfw/ruis-render-vulkan/archive/0.0.3.tar.gz"
-  sha256 "161453523e48342e22233834a63a117f775c7413ec8bce2b83cf88e460188f88"
+  url "https://github.com/cppfw/ruis-render-vulkan/archive/0.0.4.tar.gz"
+  sha256 "c39eb743acffe16014b0a843283797c9b7ea1e96d8826668e88746e8706aea43"
 
   depends_on "prorab" => :build
   depends_on "prorab-extra" => :build
