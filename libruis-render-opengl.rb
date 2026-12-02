@@ -1,8 +1,8 @@
 class LibruisRenderOpengl < Formula
   desc "OpenGl renderer for ruis GUI library."
   homepage "https://github.com/cppfw/ruis-render-opengl"
-  url "https://github.com/cppfw/ruis-render-opengl/archive/0.3.10.tar.gz"
-  sha256 "11339266caaf46f8a64bee13657058feb59fb4e0c0d50d8415627563537af3cf"
+  url "https://github.com/cppfw/ruis-render-opengl/archive/0.3.11.tar.gz"
+  sha256 "1c08b2cae055a7ebb2b76604bd2d98d2477e6e1663e406d2f5c4ce22d9dfe383"
 
   depends_on "prorab" => :build
   depends_on "prorab-extra" => :build
