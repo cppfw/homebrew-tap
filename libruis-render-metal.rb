@@ -1,8 +1,8 @@
 class LibruisRenderMetal < Formula
   desc "Metal renderer for the ruis GUI library."
   homepage "https://github.com/cppfw/ruis-render-metal"
-  url "https://github.com/cppfw/ruis-render-metal/archive/1.0.2.tar.gz"
-  sha256 "ed92e4caf400cbf3a5a5a5eabac6007bd770f12c15d03bc56bbf1d13900be10a"
+  url "https://github.com/cppfw/ruis-render-metal/archive/1.0.3.tar.gz"
+  sha256 "3e88bc388aa1d42ebce3011c9245ba658b32e39d54f8826c14957a6dba52efb1"
 
   depends_on "prorab" => :build
   depends_on "prorab-extra" => :build
