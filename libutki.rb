@@ -1,8 +1,8 @@
 class Libutki < Formula
   desc "C++ utility functions library. Stuff missing from std:: namespace."
   homepage "https://github.com/cppfw/utki"
-  url "https://github.com/cppfw/utki/archive/1.1.302.tar.gz"
-  sha256 "a51b641897249aa914d8bbf9889c3319c84f87ed79ed273e5b3b18ba936bfd46"
+  url "https://github.com/cppfw/utki/archive/1.1.303.tar.gz"
+  sha256 "744a4c2077e78db2dcdbf62797643faf0d94d485b08eba1067b9df0b41ff9619"
 
   depends_on "prorab" => :build
   depends_on "prorab-extra" => :build
