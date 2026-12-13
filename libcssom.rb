@@ -1,8 +1,8 @@
 class Libcssom < Formula
   desc "C++ cross-platform CSS DOM library."
   homepage "https://github.com/cppfw/cssom"
-  url "https://github.com/cppfw/cssom/archive/0.2.25.tar.gz"
-  sha256 "a9bbb21ae9dabb6bd1b4bb14c0d1e217d17b06ff53ff3ca84a794fdbfb50fd20"
+  url "https://github.com/cppfw/cssom/archive/0.2.26.tar.gz"
+  sha256 "e52b9e46161aeeb1a393224bf9112065826652ee5a4d36ae4abb11f5470cad1b"
 
   depends_on "prorab" => :build
   depends_on "prorab-extra" => :build
