@@ -1,8 +1,8 @@
 class Libruis < Formula
   desc "C++ cross-platform GUI library."
   homepage "https://github.com/cppfw/ruis"
-  url "https://github.com/cppfw/ruis/archive/0.6.32.tar.gz"
-  sha256 "a862cac7bd7ac988aea22a188678cbd2c8dae25d46c8e8fdb79fe4b948e40888"
+  url "https://github.com/cppfw/ruis/archive/0.6.33.tar.gz"
+  sha256 "95b287542b4b94c664888954355545816368288d9e74e1c3bf38f38223f6c34c"
 
   depends_on "prorab" => :build
   depends_on "prorab-extra" => :build
