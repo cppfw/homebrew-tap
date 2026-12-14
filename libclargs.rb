@@ -1,8 +1,8 @@
 class Libclargs < Formula
   desc "C++ cross-platform library for parsing command line arguments."
   homepage "https://github.com/cppfw/clargs"
-  url "https://github.com/cppfw/clargs/archive/0.2.74.tar.gz"
-  sha256 "238ae79d84c5cd996731072b3a8f0732f497b717d665c54dae7df0226c6e59ee"
+  url "https://github.com/cppfw/clargs/archive/0.2.75.tar.gz"
+  sha256 "b7befc3c880670525183118e010a9a67a7b66373a2bd8185994cff1fd3fa43ce"
 
   depends_on "prorab" => :build
   depends_on "prorab-extra" => :build
