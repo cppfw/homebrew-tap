@@ -1,8 +1,8 @@
 class Libtst < Formula
   desc "C++ testing framework."
   homepage "https://github.com/cppfw/tst"
-  url "https://github.com/cppfw/tst/archive/0.3.52.tar.gz"
-  sha256 "9266be515f646e46dd51f42fcff465cd665187e98efd6ba64d8714b219789679"
+  url "https://github.com/cppfw/tst/archive/0.3.53.tar.gz"
+  sha256 "557ab3dae12c3ec08741c218bb1858ddc7eb4cd11227b06b44a8d9adf8619e3d"
 
   depends_on "prorab" => :build
   depends_on "prorab-extra" => :build
