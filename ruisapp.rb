@@ -1,8 +1,8 @@
 class Ruisapp < Formula
   desc "Intrusive C++ cross-platform OpenGL based GUI library."
   homepage "https://github.com/cppfw/ruisapp"
-  url "https://github.com/cppfw/ruisapp/archive/0.2.152.tar.gz"
-  sha256 "55fb43381dabbee10d5ed79a0152a201040c7204978612dac76f8cf8c3910fe3"
+  url "https://github.com/cppfw/ruisapp/archive/0.2.153.tar.gz"
+  sha256 "03c49c8df3cbe02397bf80c91ba2f1d4d9504465370786d00e6bc388f67f01eb"
 
   depends_on "prorab" => :build
   depends_on "prorab-extra" => :build
